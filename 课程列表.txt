@@ -1,0 +1,6 @@
+20260108
+https://cvs.seu.edu.cn/jy-application-resourcemanage/v1/course_vod_urls_new?courseId=1489488
+https://cvs.seu.edu.cn/jy-application-resourcemanage/v1/course_vod_urls_new?courseId=1489489
+20260106
+https://cvs.seu.edu.cn/jy-application-resourcemanage/v1/course_vod_urls_new?courseId=1491865
+https://cvs.seu.edu.cn/jy-application-resourcemanage/v1/course_vod_urls_new?courseId=1491866
